@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "hh-course-project"
+version = "0.1.0"
+description = "Course project: PostgreSQL database with employers and vacancies from hh.ru"
+authors = ["ALT Sisyphus <altsisyphus@gamil.com>"]
+readme = "README.md"
+packages = [{ include = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+requests = "^2.32.0"
+psycopg2-binary = "^2.9.9"
+python-dotenv = "^1.0.1"
+
+[tool.poetry.group.dev.dependencies]
+flake8 = "^7.1.0"
+black = "^24.8.0"
+isort = "^5.13.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
